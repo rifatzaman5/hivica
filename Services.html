@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hivica - Services</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts - Inter and Poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu-overlay"></div>
+    <!-- add to top -->
+    <button id="feature-back-to-top" class="feature-back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    <!-- Sticky Navbar (initially hidden) -->
+    <nav class="sticky-navbar" id="stickyNavbar">
+      <div class="container">
+        <div class="sticky-container">
+          <a href="Home.html">
+            <img
+              class="sticky-logo"
+              src="/assets/images/hivica-logo.svg"
+              alt="Hivica Logo"
+            />
+          </a>
+          <button class="sticky-toggler" id="stickyToggler" type="button">
+            <i class="fas fa-bars"></i>
+          </button>
+          <div class="sticky-menu" id="stickyMenu">
+            <ul class="sticky-nav-items">
+              <li class="nav-item-dropdown">
+                <a
+                  href="Services.html"
+                  class="nav-link-text sticky-dropdown-toggle"
+                >
+                  Services <i class="fas fa-chevron-down dropdown-icon"></i>
+                </a>
+                <div class="services-dropdown">
+                  <a href="Services.html" class="dropdown-item">SEO Services</a>
+                  <a href="Services.html" class="dropdown-item"
+                    >PPC Advertising</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Branding & Identity Design</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Graphic & Motion Design</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Website Maintenance & Support</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Lead Generation Services</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >CRM & Sales Automation</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >E-commerce Sales Growth Services</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Affiliate & Performance Marketing</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Outbound & Cold Sales Services</a
+                  >
+                </div>
+              </li>
+              <li class="nav-item">
+                <a href="About-us.html" class="nav-link-text">About us</a>
+              </li>
+              <li class="nav-item">
+                <a href="Contact-us.html" class="nav-link-text">Contact us</a>
+              </li>
+            </ul>
+            <div class="sticky-buttons">
+              <a href="#" class="btn-signup sticky-btn">Sign up</a>
+              <a href="#" class="btn-login sticky-btn">Log In</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Main Container with Everything Inside -->
+    <div class="container main-container" id="mainContainer">
+      <!-- Main Navbar inside the container -->
+      <nav class="navbar navbar-custom" id="mainNavbar">
+        <a class="navbar-brand" href="Home.html">
+          <img
+            class="navbar-logo"
+            src="/assets/images/hivica-logo.svg"
+            alt="Hivica Logo"
+          />
+        </a>
+        <button class="navbar-toggler" type="button" id="navbarToggler">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="navbar-menu-container" id="navbarMenu">
+          <ul class="navbar-nav-items">
+            <li class="nav-item-dropdown">
+              <a
+                href="Services.html"
+                class="nav-link-text main-dropdown-toggle"
+                id="servicesDropdown"
+              >
+                Services <i class="fas fa-chevron-down dropdown-icon"></i>
+              </a>
+              <div class="services-dropdown" id="servicesMenu">
+                <a href="Services.html" class="dropdown-item">SEO Services</a>
+                <a href="Services.html" class="dropdown-item"
+                  >PPC Advertising</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Branding & Identity Design</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Graphic & Motion Design</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Website Maintenance & Support</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Lead Generation Services</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >CRM & Sales Automation</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >E-commerce Sales Growth Services</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Affiliate & Performance Marketing</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Outbound & Cold Sales Services</a
+                >
+              </div>
+            </li>
+            <li class="nav-item">
+              <a href="About-us.html" class="nav-link-text">About us</a>
+            </li>
+            <li class="nav-item">
+              <a href="Contact-us.html" class="nav-link-text">Contact us</a>
+            </li>
+          </ul>
+          <div class="navbar-buttons">
+            <a href="#" class="btn-signup">Sign up</a>
+            <a href="#" class="btn-login">Log In</a>
+          </div>
+        </div>
+      </nav>
+      <!-- Hero Section -->
+      <section
+        class="about-hero-section bg-dark text-white position-relative py-5 my-md-5"
+      >
+        <div class="container py-md-4">
+          <div class="row align-items-center justify-content-center">
+            <div class="col-lg-10 text-center position-relative z-index-1">
+              <h1 class="about-hero-heading display-4 mb-3 fw-semibold">
+                Heading for hero section
+              </h1>
+              <p class="about-hero-text lead mb-4">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+                commodo ligula eget dolor. Aenean massa. Cum sociis natoque
+                penatibus et magnis dis parturient montes, nascetur ridiculus
+                mus. Donec quam felis, ultricies nec, pellentesque eu, pretium
+                quis, sem. Nulla consequat massa quis enim. Donec pede justo,
+                fringilla vel, aliquet nec, vulputate eget, arcu.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Background Elements -->
+        <div
+          class="about-hero-background position-absolute top-0 start-0 w-100 h-100 overflow-hidden"
+        >
+          <div class="about-hero-image position-relative w-100 h-100">
+            <div
+              class="about-ellipse-19 position-absolute rounded-circle"
+            ></div>
+            <div
+              class="about-ellipse-17 position-absolute rounded-circle"
+            ></div>
+            <div
+              class="about-ellipse-18 position-absolute rounded-circle"
+            ></div>
+          </div>
+        </div>
+      </section>
+      <!-- qoute about -->
+      <section class="quote-about-section mt-5">
+        <div class="quote-about-circle-bottom-left"></div>
+        <div class="quote-about-circle-top-right"></div>
+
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-10 col-md-11 col-12">
+              <blockquote class="quote-about-text mb-0">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+                commodo ligula eget dolor. Aenean massa. Cum sociis natoque
+                penatibus et magnis dis parturient montes, nascetur ridiculus
+                mus. Donec quam felis, ultricies nec, pellentesque eu, pretium
+                quis, sem. Nulla consequat massa quis enim. Donec pede justo,
+                fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo,
+                rhoncus ut, imperdiet a, venenatis vitae.
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Features Section -->
+      <section class="feature-section py-4 my-md-5">
+        <div class="row">
+          <div class="col-12">
+            <div
+              class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4"
+            >
+              <div class="feature-badge mb-3 mb-md-0">
+                <span class="feature-badge-text">Features</span>
+              </div>
+              <a
+                href="#"
+                class="feature-cta-button d-flex align-items-center justify-content-center"
+              >
+                <span class="feature-cta-text me-2">Explore All Features</span>
+                <i class="fas fa-chevron-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-12">
+            <h2 class="feature-heading">
+              Lorem ipsum dolor sit amet, <br />
+              consectetuer adipiscing elit.
+            </h2>
+          </div>
+        </div>
+      </section>
+      <section class="feature-cards-section py-5">
+        <!-- Decorative Ellipses -->
+        <div class="vision-ellipse-groups">
+          <div class="vision-ellipse-20 vision-ellipse-21"></div>
+          <div class="vision-ellipse-22"></div>
+        </div>
+        <div class="row g-4">
+          <!-- Web & Mobile Development Card -->
+          <div class="col-12 col-md-5">
+            <div class="feature-card left-card">
+              <h3 class="feature-card-title">Web & Mobile Development</h3>
+              <p class="feature-card-description">
+                We can deliver multi-channel applications that run on the web
+                and mobile.
+              </p>
+              <div class="feature-card-image">
+                <img
+                  src="/assets/images/feature-left.svg"
+                  alt="Web Logo"
+                  class="card-icon web-icon"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Low Code Architecture Card -->
+          <div class="col-12 col-md-7">
+            <div class="feature-card right-card">
+              <h3 class="feature-card-title">
+                Low Code Architecture & Development
+              </h3>
+              <p class="feature-card-description">
+                We are experts in low-code development. Lean on us to help guide
+                you on your low code journey or simply utilize our experts to
+                deliver your projects quicker.
+              </p>
+              <div class="feature-card-image">
+                <img
+                  src="/assets/images/feature-right.svg"
+                  alt="Low Code Architecture"
+                  class="browser-mockup right-browser"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 my-3">
+          <!-- Low Code Architecture Card -->
+          <div class="col-12 col-md-7">
+            <div class="feature-card right-card">
+              <h3 class="feature-card-title">
+                Low Code Architecture & Development
+              </h3>
+              <p class="feature-card-description">
+                We are experts in low-code development. Lean on us to help guide
+                you on your low code journey or simply utilize our experts to
+                deliver your projects quicker.
+              </p>
+              <div class="feature-card-image">
+                <img
+                  src="/assets/images/feature-right.svg"
+                  alt="Low Code Architecture"
+                  class="browser-mockup right-browser"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- Web & Mobile Development Card -->
+          <div class="col-12 col-md-5">
+            <div class="feature-card left-card">
+              <h3 class="feature-card-title">Web & Mobile Development</h3>
+              <p class="feature-card-description">
+                We can deliver multi-channel applications that run on the web
+                and mobile.
+              </p>
+              <div class="feature-card-image">
+                <img
+                  src="/assets/images/feature-left.svg"
+                  alt="Web Logo"
+                  class="card-icon web-icon"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 my-3">
+          <!-- Web & Mobile Development Card -->
+          <div class="col-12 col-md-5">
+            <div class="feature-card left-card">
+              <h3 class="feature-card-title">Web & Mobile Development</h3>
+              <p class="feature-card-description">
+                We can deliver multi-channel applications that run on the web
+                and mobile.
+              </p>
+              <div class="feature-card-image">
+                <img
+                  src="/assets/images/feature-left.svg"
+                  alt="Web Logo"
+                  class="card-icon web-icon"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Low Code Architecture Card -->
+          <div class="col-12 col-md-7">
+            <div class="feature-card right-card">
+              <h3 class="feature-card-title">
+                Low Code Architecture & Development
+              </h3>
+              <p class="feature-card-description">
+                We are experts in low-code development. Lean on us to help guide
+                you on your low code journey or simply utilize our experts to
+                deliver your projects quicker.
+              </p>
+              <div class="feature-card-image">
+                <img
+                  src="/assets/images/feature-right.svg"
+                  alt="Low Code Architecture"
+                  class="browser-mockup right-browser"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- banner -->
+
+      <section class="feature-section py-4 my-md-5">
+        <div class="row">
+          <div class="col-12">
+            <div
+              class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4"
+            >
+              <div class="feature-badge mb-3 mb-md-0">
+                <span class="feature-badge-text">Features</span>
+              </div>
+              <a
+                href="#"
+                class="feature-cta-button d-flex align-items-center justify-content-center"
+              >
+                <span class="feature-cta-text me-2">Explore All Features</span>
+                <i class="fas fa-chevron-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-12">
+            <h2 class="feature-heading">
+              Lorem ipsum dolor sit amet, <br />
+              consectetuer adipiscing elit.
+            </h2>
+          </div>
+        </div>
+      </section>
+      <section class="service-section">
+        <div>
+          <div class="row service-row">
+            <!-- First Row - Left to Right -->
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="Creative Solutions"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">Creative Solutions</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="Digital Marketing"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">Digital Marketing</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="Web Development"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">Web Development</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <div class="row service-row">
+            <!-- Second Row - Right to Left -->
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="App Development"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">App Development</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="SEO Optimization"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">SEO Optimization</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="UI/UX Design"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">UI/UX Design</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <div class="row service-row">
+            <!-- Third Row - Left to Right -->
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="E-commerce Solutions"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">E-commerce Solutions</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="Content Strategy"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">Content Strategy</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 service-col">
+              <article class="service-card">
+                <header class="service-header">
+                  <img
+                    src="/assets/images/card-bulb.svg"
+                    alt="Brand Identity"
+                    class="service-icon"
+                  />
+                  <h3 class="service-title">Brand Identity</h3>
+                </header>
+                <div class="service-description">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                    ullamco laboris nisi ut aliquip.
+                  </p>
+                </div>
+                <footer class="text-center">
+                  <a href="#" class="btn service-btn">Learn More</a>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- pricing -->
+      <section class="pricing-section my-md-4 py-md-4">
+        <div>
+          <header class="row justify-content-center text-center my-3">
+            <div class="col-lg-8">
+              <div class="commitment-tag">
+                <span class="commitment-tag-text">Our Mission</span>
+              </div>
+              <h2 class="commitment-title">
+                Lorem ipsum dolor sit amet, <br />
+                consectetuer adipiscing elit.
+              </h2>
+            </div>
+          </header>
+
+          <div class="row">
+            <!-- Basic Plan -->
+            <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+              <div class="pricing-card">
+                <div class="pricing-callout">
+                  <div class="pricing-callout-text">Most popular!</div>
+                  <svg
+                    class="pricing-callout-arrow"
+                    width="60"
+                    height="46"
+                    viewBox="0 0 60 46"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M9.22032 42.4487C9.06297 43.262 9.59476 44.0489 10.4081 44.2063C11.2215 44.3636 12.0084 43.8318 12.1657 43.0185L9.22032 42.4487ZM50.5838 3.79132C51.4048 3.68035 51.9804 2.92487 51.8694 2.10391C51.7584 1.28295 51.0029 0.707389 50.182 0.818364L50.5838 3.79132ZM4.78701 32.3309C4.36014 31.6209 3.43853 31.3914 2.72855 31.8183C2.01857 32.2452 1.78907 33.1668 2.21594 33.8768L4.78701 32.3309ZM8.97646 42.21L7.69093 42.9829L7.69165 42.9841L8.97646 42.21ZM12.593 43.2607L11.98 41.8917L11.9788 41.8922L12.593 43.2607ZM23.5121 40.0157C24.2682 39.6772 24.6067 38.7898 24.2682 38.0337C23.9297 37.2776 23.0423 36.939 22.2862 37.2776L23.5121 40.0157ZM10.693 42.7336C12.1657 43.0185 12.1656 43.0188 12.1656 43.0191C12.1656 43.0191 12.1656 43.0193 12.1656 43.0193C12.1656 43.0193 12.1656 43.019 12.1657 43.0185C12.1659 43.0174 12.1663 43.0153 12.1669 43.0122C12.1682 43.0059 12.1703 42.9954 12.1732 42.9809C12.1791 42.9518 12.1884 42.9065 12.2013 42.8457C12.2272 42.7241 12.2673 42.5405 12.3231 42.3009C12.4347 41.8218 12.6086 41.1194 12.8549 40.2422C13.3479 38.4864 14.1289 36.0372 15.2771 33.2783C17.583 27.7376 21.3233 21.0616 27.0835 16.2003L25.1487 13.9077C18.876 19.2014 14.9048 26.3652 12.5074 32.1256C11.3039 35.0172 10.4853 37.5838 9.9666 39.4312C9.70706 40.3556 9.5221 41.1017 9.40127 41.6205C9.34085 41.88 9.29643 42.0828 9.26671 42.2229C9.25185 42.2929 9.24066 42.3472 9.23298 42.3851C9.22915 42.404 9.22618 42.4189 9.22408 42.4295C9.22303 42.4348 9.22219 42.4391 9.22156 42.4423C9.22125 42.4439 9.22099 42.4452 9.22078 42.4463C9.22068 42.4468 9.22056 42.4474 9.22051 42.4477C9.22041 42.4482 9.22032 42.4487 10.693 42.7336ZM27.0835 16.2003C38.8961 6.23119 48.2846 4.10213 50.5838 3.79132L50.182 0.818364C47.3234 1.20477 37.4018 3.56674 25.1487 13.9077L27.0835 16.2003ZM2.21594 33.8768L7.69093 42.9829L10.262 41.437L4.78701 32.3309L2.21594 33.8768ZM7.69165 42.9841C8.83391 44.8799 11.2202 45.521 13.2071 44.6292L11.9788 41.8922C11.2777 42.2069 10.5659 41.9414 10.2613 41.4358L7.69165 42.9841ZM13.2059 44.6298L23.5121 40.0157L22.2862 37.2776L11.98 41.8917L13.2059 44.6298Z"
+                      fill="#2a75ff"
+                    />
+                  </svg>
+                </div>
+                <div class="pricing-card-header">
+                  <div class="pricing-card-price">$10/mth</div>
+                  <h3 class="pricing-card-title">Basic plan</h3>
+                  <p class="pricing-card-subtitle">Billed annually.</p>
+                </div>
+                <div class="pricing-card-content">
+                  <ul class="pricing-card-features">
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Access to all basic features</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Basic reporting and analytics</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Up to 10 individual users</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >20GB individual data each user</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Basic chat and email support</span
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="pricing-card-footer">
+                  <a href="#" class="pricing-btn">
+                    Get started
+                    <i class="fas fa-chevron-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Business Plan -->
+            <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+              <div class="pricing-card">
+                <div class="pricing-card-header">
+                  <div class="pricing-card-price">$20/mth</div>
+                  <h3 class="pricing-card-title">Business plan</h3>
+                  <p class="pricing-card-subtitle">Billed annually.</p>
+                </div>
+                <div class="pricing-card-content">
+                  <ul class="pricing-card-features">
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >200+ integrations</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Advanced reporting and analytics</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Up to 20 individual users</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >40GB individual data each user</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Priority chat and email support</span
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="pricing-card-footer">
+                  <a href="#" class="pricing-btn">
+                    Get started
+                    <i class="fas fa-chevron-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Enterprise Plan -->
+            <div class="col-lg-4 col-md-6">
+              <div class="pricing-card">
+                <div class="pricing-card-header">
+                  <div class="pricing-card-price">$40/mth</div>
+                  <h3 class="pricing-card-title">Enterprise plan</h3>
+                  <p class="pricing-card-subtitle">Billed annually.</p>
+                </div>
+                <div class="pricing-card-content">
+                  <ul class="pricing-card-features">
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Advanced custom fields</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Audit log and data history</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Unlimited individual users</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Unlimited individual data</span
+                      >
+                    </li>
+                    <li class="pricing-card-feature">
+                      <img src="/assets/images/Check icon.svg" alt="Check" />
+                      <span class="pricing-card-feature-text"
+                        >Personalised+priority service</span
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="pricing-card-footer">
+                  <a href="#" class="pricing-btn">
+                    Get started
+                    <i class="fas fa-chevron-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- process -->
+
+      <section class="our-process-section py-5 my-5">
+        <div>
+          <div class="row align-items-start gy-5">
+            <div class="col-lg-6">
+              <div class="our-process-intro">
+                <div class="our-process-tag mb-3">
+                  <span class="our-process-tag-text">Our Process</span>
+                </div>
+                <h2 class="our-process-title">
+                  Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
+                </h2>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="our-process-cards">
+                <div class="our-process-card mb-4">
+                  <div class="our-process-card-content">
+                    <div class="our-process-card-icon">
+                      <img
+                        src="/assets/images/process-bulb.svg"
+                        alt="Process Step 1"
+                        class="our-process-icon-img"
+                      />
+                    </div>
+                    <div class="our-process-card-text">
+                      <h3 class="our-process-card-title">Heading</h3>
+                      <p class="our-process-card-description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Suspendisse varius elementum tristique. Duis cursus, mi
+                        quis viverra ut commodo diam libero.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="our-process-card mb-4">
+                  <div class="our-process-card-content">
+                    <div class="our-process-card-icon">
+                      <img
+                        src="/assets/images/process-bulb.svg"
+                        alt="Process Step 2"
+                        class="our-process-icon-img"
+                      />
+                    </div>
+                    <div class="our-process-card-text">
+                      <h3 class="our-process-card-title">Heading</h3>
+                      <p class="our-process-card-description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Suspendisse varius elementum tristique. Duis cursus, mi
+                        quis viverra ut commodo diam libero.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="our-process-card mb-4">
+                  <div class="our-process-card-content">
+                    <div class="our-process-card-icon">
+                      <img
+                        src="/assets/images/process-bulb.svg"
+                        alt="Process Step 3"
+                        class="our-process-icon-img"
+                      />
+                    </div>
+                    <div class="our-process-card-text">
+                      <h3 class="our-process-card-title">Heading</h3>
+                      <p class="our-process-card-description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Suspendisse varius elementum tristique. Duis cursus, mi
+                        quis viverra ut commodo diam libero.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="our-process-card">
+                  <div class="our-process-card-content">
+                    <div class="our-process-card-icon">
+                      <img
+                        src="/assets/images/process-bulb.svg"
+                        alt="Process Step 4"
+                        class="our-process-icon-img"
+                      />
+                    </div>
+                    <div class="our-process-card-text">
+                      <h3 class="our-process-card-title">Heading</h3>
+                      <p class="our-process-card-description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Suspendisse varius elementum tristique. Duis cursus, mi
+                        quis viverra ut commodo diam libero.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="banner-section container-fluid my-5 py-5">
+        <div class="container-fluid p-0">
+          <div class="banner-wrapper">
+            <!-- First banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner2.svg"
+                  alt="Brand Icon 1"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Second banner item -->
+            <div class="banner-item">
+              <div class="banner-logo">
+                <img
+                  src="/assets/images/google.svg"
+                  alt="Brand Logo"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Third banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner3.svg"
+                  alt="Brand Icon 2"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+            <!-- First banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner2.svg"
+                  alt="Brand Icon 1"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Second banner item -->
+            <div class="banner-item">
+              <div class="banner-logo">
+                <img
+                  src="/assets/images/google.svg"
+                  alt="Brand Logo"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Third banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner3.svg"
+                  alt="Brand Icon 2"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+            <!-- First banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner2.svg"
+                  alt="Brand Icon 1"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Second banner item -->
+            <div class="banner-item">
+              <div class="banner-logo">
+                <img
+                  src="/assets/images/google.svg"
+                  alt="Brand Logo"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Third banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner3.svg"
+                  alt="Brand Icon 2"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+            <!-- First banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner2.svg"
+                  alt="Brand Icon 1"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Second banner item -->
+            <div class="banner-item">
+              <div class="banner-logo">
+                <img
+                  src="/assets/images/google.svg"
+                  alt="Brand Logo"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Third banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner3.svg"
+                  alt="Brand Icon 2"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+            <!-- First banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner2.svg"
+                  alt="Brand Icon 1"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Second banner item -->
+            <div class="banner-item">
+              <div class="banner-logo">
+                <img
+                  src="/assets/images/google.svg"
+                  alt="Brand Logo"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Third banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner3.svg"
+                  alt="Brand Icon 2"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+            <!-- First banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner2.svg"
+                  alt="Brand Icon 1"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Second banner item -->
+            <div class="banner-item">
+              <div class="banner-logo">
+                <img
+                  src="/assets/images/google.svg"
+                  alt="Brand Logo"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+
+            <!-- Third banner item -->
+            <div class="banner-item">
+              <div class="banner-icon">
+                <img
+                  src="/assets/images/banner3.svg"
+                  alt="Brand Icon 2"
+                  class="banner-img"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- testmonial -->
+      <section class="testimonial-section my-5 py-5">
+        <div class="container">
+          <div class="testimonial-section-header">
+            <div>
+              <div class="testimonial-badge">Testimonials</div>
+              <h2 class="testimonial-section-title">
+                Lorem ipsum dolor sit amet, <br />
+                consectetuer adipiscing elit.
+              </h2>
+            </div>
+            <a href="#" class="testimonial-view-all-btn">
+              View All Integrations <i class="fas fa-angle-right"></i>
+            </a>
+          </div>
+
+          <div class="testimonial-slider-container">
+            <div class="testimonial-slider" id="testimonialSlider">
+              <!-- Card 1 -->
+              <div class="testimonial-card" data-index="0">
+                <h3 class="testimonial-card-title">
+                  Solid foundation for any project
+                </h3>
+                <div class="testimonial-card-text">
+                  <p>
+                    "FlowBite provides a robust set of design tokens and
+                    components based on the popular Tailwind CSS framework. From
+                    the most used UI components like forms and navigation bars
+                    to the whole app screens designed both for desktop and
+                    mobile, this UI kit provides a solid foundation for any
+                    project."
+                  </p>
+                </div>
+                <div class="testimonial-avatar-group">
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left2.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar testimonial-avatar-center">
+                    <img
+                      src="/assets/images/center-men.svg"
+                      alt="Main user avatar"
+                    />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/right1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="testimonial-card testimonial-active" data-index="1">
+                <h3 class="testimonial-card-title">
+                  Solid foundation for any project
+                </h3>
+                <div class="testimonial-card-text">
+                  <p>
+                    "FlowBite provides a robust set of design tokens and
+                    components based on the popular Tailwind CSS framework. From
+                    the most used UI components like forms and navigation bars
+                    to the whole app screens designed both for desktop and
+                    mobile, this UI kit provides a solid foundation for any
+                    project."
+                  </p>
+                </div>
+                <div class="testimonial-avatar-group">
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left2.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar testimonial-avatar-center">
+                    <img
+                      src="/assets/images/center-men.svg"
+                      alt="Main user avatar"
+                    />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/right1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="testimonial-card" data-index="2">
+                <h3 class="testimonial-card-title">
+                  Solid foundation for any project
+                </h3>
+                <div class="testimonial-card-text">
+                  <p>
+                    "FlowBite provides a robust set of design tokens and
+                    components based on the popular Tailwind CSS framework. From
+                    the most used UI components like forms and navigation bars
+                    to the whole app screens designed both for desktop and
+                    mobile, this UI kit provides a solid foundation for any
+                    project."
+                  </p>
+                </div>
+                <div class="testimonial-avatar-group">
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left2.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar testimonial-avatar-center">
+                    <img
+                      src="/assets/images/center-men.svg"
+                      alt="Main user avatar"
+                    />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/right1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 4 -->
+              <div class="testimonial-card" data-index="3">
+                <h3 class="testimonial-card-title">
+                  Incredibly versatile system
+                </h3>
+                <div class="testimonial-card-text">
+                  <p>
+                    "What impressed me most about this design system is how
+                    incredibly versatile it is. We've been able to adapt it for
+                    multiple projects with different design requirements, and it
+                    consistently delivers excellent results."
+                  </p>
+                </div>
+                <div class="testimonial-avatar-group">
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left2.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar testimonial-avatar-center">
+                    <img
+                      src="/assets/images/center-men.svg"
+                      alt="Main user avatar"
+                    />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/right1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 5 -->
+              <div class="testimonial-card" data-index="4">
+                <h3 class="testimonial-card-title">Saved us countless hours</h3>
+                <div class="testimonial-card-text">
+                  <p>
+                    "The comprehensive component library has saved our
+                    development team countless hours of work. We don't have to
+                    reinvent the wheel for every new feature, and the
+                    consistency across our application has improved
+                    dramatically."
+                  </p>
+                </div>
+                <div class="testimonial-avatar-group">
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left2.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar testimonial-avatar-center">
+                    <img
+                      src="/assets/images/center-men.svg"
+                      alt="Main user avatar"
+                    />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/right1.svg" alt="User avatar" />
+                  </div>
+                  <div class="testimonial-avatar">
+                    <img src="/assets/images/left1.svg" alt="User avatar" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="testimonial-slider-nav-btn testimonial-prev-btn">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="testimonial-slider-nav-btn testimonial-next-btn">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- footer -->
+      <footer class="footer my-5">
+        <div class="container-fluid">
+          <!-- First Row with Company, Support, Legal -->
+          <div class="row footer-row">
+            <div class="col-6 col-lg-2 footer-col">
+              <h3 class="footer-heading">Company</h3>
+              <div>
+                <a href="About-us.html" class="footer-link">About Us</a>
+                <a href="Career.html" class="footer-link">Career</a>
+                <a href="#" class="footer-link">Press</a>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-2 footer-col">
+              <h3 class="footer-heading">Support</h3>
+              <div>
+                <a href="#" class="footer-link">Help Central</a>
+                <a href="Contact-us.html" class="footer-link">Contact Us</a>
+                <a href="Faq.html" class="footer-link">FAQs</a>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3 footer-col">
+              <h3 class="footer-heading">Legal</h3>
+              <div>
+                <a href="Privacy-policy.html" class="footer-link"
+                  >Privacy Policy</a
+                >
+                <a href="Terms-conditions.html" class="footer-link"
+                  >Terms of services</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-divider"></div>
+
+          <!-- Second Row with Contact Us and Social Media -->
+          <div class="row footer-row">
+            <div class="col-lg-4 col-md-4 col-sm-12 footer-col">
+              <h4 class="footer-contact-title">Contact Us</h4>
+              <div>
+                <p class="footer-contact-text">+92 6565 786786</p>
+                <p class="footer-contact-text">+92 6565 786786</p>
+                <p class="footer-contact-text">
+                  Building no 2 office no 8 abc, xyz
+                </p>
+                <p class="footer-contact-text">abc123@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-4 col-sm-12 footer-col">
+              <h4 class="footer-social-title">Social media</h4>
+              <div class="footer-social-icons">
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-dribbble"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-divider"></div>
+
+          <!-- Third Row with Quick Links -->
+          <div class="row footer-row">
+            <div class="col-12 footer-col">
+              <h4 class="footer-quicklink-title">Quick Link</h4>
+              <div class="footer-quicklinks">
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <!-- Copyright Section -->
+        <div class="footer-copyright">
+          <span>Copyright</span>
+          <div class="footer-copyright-icon">
+            <span>C</span>
+          </div>
+          <span>2024. All rights reserved.</span>
+        </div>
+      </footer>
+    </div>
+    <!-- Bootstrap & jQuery JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

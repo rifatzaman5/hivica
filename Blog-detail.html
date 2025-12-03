@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hivica - Blog-detail</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts - Inter and Poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu-overlay"></div>
+    <!-- add to top -->
+    <button id="feature-back-to-top" class="feature-back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    <!-- Sticky Navbar (initially hidden) -->
+    <nav class="sticky-navbar" id="stickyNavbar">
+      <div class="container">
+        <div class="sticky-container">
+          <a href="Home.html">
+            <img
+              class="sticky-logo"
+              src="/assets/images/hivica-logo.svg"
+              alt="Hivica Logo"
+            />
+          </a>
+          <button class="sticky-toggler" id="stickyToggler" type="button">
+            <i class="fas fa-bars"></i>
+          </button>
+          <div class="sticky-menu" id="stickyMenu">
+            <ul class="sticky-nav-items">
+              <li class="nav-item-dropdown">
+                <a
+                  href="Services.html"
+                  class="nav-link-text sticky-dropdown-toggle"
+                >
+                  Services <i class="fas fa-chevron-down dropdown-icon"></i>
+                </a>
+                <div class="services-dropdown">
+                  <a href="Services.html" class="dropdown-item">SEO Services</a>
+                  <a href="Services.html" class="dropdown-item"
+                    >PPC Advertising</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Branding & Identity Design</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Graphic & Motion Design</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Website Maintenance & Support</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Lead Generation Services</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >CRM & Sales Automation</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >E-commerce Sales Growth Services</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Affiliate & Performance Marketing</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Outbound & Cold Sales Services</a
+                  >
+                </div>
+              </li>
+              <li class="nav-item">
+                <a href="About-us.html" class="nav-link-text">About us</a>
+              </li>
+              <li class="nav-item">
+                <a href="Contact-us.html" class="nav-link-text">Contact us</a>
+              </li>
+            </ul>
+            <div class="sticky-buttons">
+              <a href="#" class="btn-signup sticky-btn">Sign up</a>
+              <a href="#" class="btn-login sticky-btn">Log In</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Main Container with Everything Inside -->
+    <div class="container main-container" id="mainContainer">
+      <!-- Main Navbar inside the container -->
+      <nav class="navbar navbar-custom" id="mainNavbar">
+        <a class="navbar-brand" href="Home.html">
+          <img
+            class="navbar-logo"
+            src="/assets/images/hivica-logo.svg"
+            alt="Hivica Logo"
+          />
+        </a>
+        <button class="navbar-toggler" type="button" id="navbarToggler">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="navbar-menu-container" id="navbarMenu">
+          <ul class="navbar-nav-items">
+            <li class="nav-item-dropdown">
+              <a
+                href="Services.html"
+                class="nav-link-text main-dropdown-toggle"
+                id="servicesDropdown"
+              >
+                Services <i class="fas fa-chevron-down dropdown-icon"></i>
+              </a>
+              <div class="services-dropdown" id="servicesMenu">
+                <a href="Services.html" class="dropdown-item">SEO Services</a>
+                  <a href="Services.html" class="dropdown-item"
+                    >PPC Advertising</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Branding & Identity Design</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Graphic & Motion Design</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Website Maintenance & Support</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Lead Generation Services</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >CRM & Sales Automation</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >E-commerce Sales Growth Services</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Affiliate & Performance Marketing</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Outbound & Cold Sales Services</a
+                  >
+              </div>
+            </li>
+            <li class="nav-item">
+              <a href="About-us.html" class="nav-link-text">About us</a>
+            </li>
+            <li class="nav-item">
+              <a href="Contact-us.html" class="nav-link-text">Contact us</a>
+            </li>
+          </ul>
+          <div class="navbar-buttons">
+            <a href="#" class="btn-signup">Sign up</a>
+            <a href="#" class="btn-login">Log In</a>
+          </div>
+        </div>
+      </nav>
+      <section class="blog-detail-header py-3">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <nav aria-label="breadcrumb">
+                <ol
+                  class="blog-detail-header-breadcrumb d-flex flex-wrap align-items-center m-0 p-0"
+                >
+                  <li class="blog-detail-header-item">
+                    <a href="#" class="blog-detail-header-link">Blog</a>
+                  </li>
+                  <li class="blog-detail-header-separator mx-2">&gt;</li>
+                  <li class="blog-detail-header-item">
+                    <a href="#" class="blog-detail-header-link">Inspiration</a>
+                  </li>
+                  <li class="blog-detail-header-separator mx-2">&gt;</li>
+                  <li class="blog-detail-header-item blog-detail-header-active">
+                    <a
+                      href="#"
+                      class="blog-detail-header-link blog-detail-header-current"
+                      >Writing a Strong Academic Statement: A Comprehensive
+                      Guide for Graduate Applications</a
+                    >
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="blog-detail-hero py-5">
+        <div>
+          <div class="row">
+            <!-- Main Content Column -->
+            <div class="col-lg-8 mb-4 mb-lg-0">
+              <div class="blog-detail-hero-main">
+                <div class="blog-detail-hero-header mb-4">
+                  <div
+                    class="blog-detail-hero-time d-flex align-items-center mb-2"
+                  >
+                    <img
+                      src="/assets/images/clock-blog-detail.svg"
+                      alt="Clock Icon"
+                      class="blog-detail-hero-clock me-2"
+                      width="24"
+                      height="24"
+                    />
+                    <span class="blog-detail-hero-date text-secondary small"
+                      >2024-04-17</span
+                    >
+                  </div>
+                  <h1 class="blog-detail-hero-title fw-semibold">
+                    How to Write a Literature Review and Prepare the
+                    Bibliography
+                  </h1>
+                </div>
+                <img
+                  src="/assets/images/blog-detail-main.svg"
+                  alt="Blog Feature Image"
+                  class="blog-detail-hero-image img-fluid rounded-4 w-100"
+                />
+              </div>
+            </div>
+
+            <!-- Sidebar Popular Content -->
+            <div class="col-lg-4">
+              <div class="blog-detail-hero-sidebar p-3 rounded-3">
+                <h3
+                  class="blog-detail-hero-popular text-secondary text-decoration-underline mb-4 fs-6 fw-semibold"
+                >
+                  Popular
+                </h3>
+
+                <!-- Popular Article 1 -->
+                <div class="blog-detail-hero-article mb-4">
+                  <a
+                    href="Blog-detail.html"
+                    class="blog-detail-hero-article-link text-decoration-none"
+                  >
+                    <div class="blog-detail-hero-title mb-2">
+                      <h4
+                        class="blog-detail-hero-article-title fs-6 fw-semibold text-dark"
+                      >
+                        Writing a Strong Academic Statement: A Comprehensive
+                        Guide for Graduate Applications
+                      </h4>
+                    </div>
+                    <div
+                      class="blog-detail-hero-date d-flex justify-content-end"
+                    >
+                      <span
+                        class="blog-detail-hero-article-date small text-secondary"
+                        >09-12-2024</span
+                      >
+                    </div>
+                  </a>
+                </div>
+
+                <!-- Popular Article 2 -->
+                <div class="blog-detail-hero-article mb-4">
+                  <a
+                    href="Blog-detail.html"
+                    class="blog-detail-hero-article-link text-decoration-none"
+                  >
+                    <div class="blog-detail-hero-title mb-2">
+                      <h4
+                        class="blog-detail-hero-article-title fs-6 fw-semibold text-dark"
+                      >
+                        10 Tips for Effective Academic Research Methods
+                      </h4>
+                    </div>
+                    <div
+                      class="blog-detail-hero-date d-flex justify-content-end"
+                    >
+                      <span
+                        class="blog-detail-hero-article-date small text-secondary"
+                        >15-11-2024</span
+                      >
+                    </div>
+                  </a>
+                </div>
+
+                <!-- Popular Article 3 -->
+                <div class="blog-detail-hero-article mb-4">
+                  <a
+                    href="Blog-detail.html"
+                    class="blog-detail-hero-article-link text-decoration-none"
+                  >
+                    <div class="blog-detail-hero-title mb-2">
+                      <h4
+                        class="blog-detail-hero-article-title fs-6 fw-semibold text-dark"
+                      >
+                        How to Format Your Dissertation According to Academic
+                        Standards
+                      </h4>
+                    </div>
+                    <div
+                      class="blog-detail-hero-date d-flex justify-content-end"
+                    >
+                      <span
+                        class="blog-detail-hero-article-date small text-secondary"
+                        >22-10-2024</span
+                      >
+                    </div>
+                  </a>
+                </div>
+
+                <!-- Popular Article 4 -->
+                <div class="blog-detail-hero-article">
+                  <a
+                    href="Blog-detail.html"
+                    class="blog-detail-hero-article-link text-decoration-none"
+                  >
+                    <div class="blog-detail-hero-title mb-2">
+                      <h4
+                        class="blog-detail-hero-article-title fs-6 fw-semibold text-dark"
+                      >
+                        Understanding Academic Citation Styles: APA, MLA,
+                        Chicago and More
+                      </h4>
+                    </div>
+                    <div
+                      class="blog-detail-hero-date d-flex justify-content-end"
+                    >
+                      <span
+                        class="blog-detail-hero-article-date small text-secondary"
+                        >05-10-2024</span
+                      >
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="blog-detail-description">
+        <div>
+          <div class="blog-detail-description__wrapper">
+            <!-- Main heading section -->
+            <article class="blog-detail-description__section">
+              <header class="blog-detail-description__header">
+                <h1 class="blog-detail-description__title">
+                  Writing a Strong Academic Statement: A Comprehensive Guide for
+                  Graduate Applications
+                </h1>
+                <p class="blog-detail-description__intro">
+                  If one is thinking about getting into a graduate school, then
+                  one of the vital parts of the application is an academic
+                  statement. This document enables you to present yourself
+                  academically, philosophies, and prospective integrating your
+                  graduate education. In this complete overview, you will learn
+                  about writing powerful academic statements with examples,
+                  formats and tips based on various academic years and for PhD
+                  programs.
+                </p>
+              </header>
+            </article>
+
+            <!-- Why important section -->
+            <article class="blog-detail-description__section">
+              <h2 class="blog-detail-description__subtitle">
+                Why is an Academic Statement Important?
+              </h2>
+              <ul class="blog-detail-description__list">
+                <li class="blog-detail-description__list-item">
+                  <h3 class="blog-detail-description__list-heading">
+                    Showcases Your Academic Journey:
+                  </h3>
+                  <p class="blog-detail-description__list-text">
+                    It gives information about your academic achievements,
+                    certifications, and previous course work among other things.
+                  </p>
+                </li>
+
+                <li class="blog-detail-description__list-item">
+                  <h3 class="blog-detail-description__list-heading">
+                    Demonstrates Your Research Interests:
+                  </h3>
+                  <p class="blog-detail-description__list-text">
+                    Offers an opportunity to explain the areas you wish to cover
+                    or the particular focus of your research and how it fits
+                    into the program they are applying for.
+                  </p>
+                </li>
+
+                <li class="blog-detail-description__list-item">
+                  <h3 class="blog-detail-description__list-heading">
+                    Reflects Your Career Aspirations:
+                  </h3>
+                  <p class="blog-detail-description__list-text">
+                    It enables one to explain the academic and career
+                    aspirations that one has beyond the current year.
+                  </p>
+                </li>
+              </ul>
+            </article>
+
+            <!-- How to write section -->
+            <article class="blog-detail-description__section">
+              <h2 class="blog-detail-description__subtitle">
+                How to Write an Academic Statement
+              </h2>
+              <p class="blog-detail-description__text">
+                In creating an academic statement, considerable thought must be
+                spent into the making of the statement. Remember, you have to
+                grab the attention and guide the reader through your statement,
+                here is a road map on how to write one.
+              </p>
+
+              <div class="blog-detail-description__steps">
+                <!-- Step 1 -->
+                <section class="blog-detail-description__step">
+                  <h3 class="blog-detail-description__step-title">
+                    1. Understand the Requirements
+                  </h3>
+                  <p class="blog-detail-description__step-text">
+                    Take some time to examine the rules and instructions
+                    specific to the academic statement for the university you
+                    are applying to. Depending on the program you select, you
+                    may be given certain questions to answer about the program
+                    or may be given a general direction.
+                  </p>
+                </section>
+
+                <!-- Step 2 -->
+                <section class="blog-detail-description__step">
+                  <h3 class="blog-detail-description__step-title">
+                    2. Outline Your Academic Journey
+                  </h3>
+                  <p class="blog-detail-description__step-text">
+                    Take some time to examine the rules and instructions
+                    specific to the academic statement for the university you
+                    are applying to. Depending on the program you select, you
+                    may be given certain questions to answer about the program
+                    or may be given a general direction.
+                  </p>
+
+                  <ul class="blog-detail-description__substeps">
+                    <li class="blog-detail-description__substep">
+                      <h4 class="blog-detail-description__substep-heading">
+                        Educational Background:
+                      </h4>
+                      <p class="blog-detail-description__substep-text">
+                        First of all, it is necessary to briefly describe your
+                        education experience, concentration on undergraduate and
+                        any graduate level.
+                      </p>
+                    </li>
+
+                    <li class="blog-detail-description__substep">
+                      <h4 class="blog-detail-description__substep-heading">
+                        Key Achievements:
+                      </h4>
+                      <p class="blog-detail-description__substep-text">
+                        Both highlight any achievements, achievements and honors
+                        gotten by the candidate in form of awards or any other
+                        accomplishment.
+                      </p>
+                    </li>
+
+                    <li class="blog-detail-description__substep">
+                      <h4 class="blog-detail-description__substep-heading">
+                        Relevant Coursework:
+                      </h4>
+                      <p class="blog-detail-description__substep-text">
+                        Note specifically any courses if they are of interest to
+                        your research or the specific program to which you are
+                        applying.
+                      </p>
+                    </li>
+                  </ul>
+                </section>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="blog-detail-cards my-md-4">
+        <h2 class="blog-detail-cards-heading">Related post</h2>
+        <div class="row">
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="Blog-detail.html" class="blog-detail-cards-item">
+              <div class="blog-detail-cards-card">
+                <img
+                  class="blog-detail-cards-image"
+                  src="/assets/images/related-post-blog.svg"
+                  alt="Blog thumbnail"
+                />
+                <div class="blog-detail-cards-content">
+                  <h3 class="blog-detail-cards-title">
+                    Top 10 Features That Make Midlands Airport Parking Stand
+                    Out, Top 10 Features That Make Midlands Airport Parking
+                    Stand Out.
+                  </h3>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="Blog-detail.html" class="blog-detail-cards-item">
+              <div class="blog-detail-cards-card">
+                <img
+                  class="blog-detail-cards-image"
+                  src="/assets/images/related-post-blog.svg"
+                  alt="Blog thumbnail"
+                />
+                <div class="blog-detail-cards-content">
+                  <h3 class="blog-detail-cards-title">
+                    Top 10 Features That Make Midlands Airport Parking Stand
+                    Out, Top 10 Features That Make Midlands Airport Parking
+                    Stand Out.
+                  </h3>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="Blog-detail.html" class="blog-detail-cards-item">
+              <div class="blog-detail-cards-card">
+                <img
+                  class="blog-detail-cards-image"
+                  src="/assets/images/related-post-blog.svg"
+                  alt="Blog thumbnail"
+                />
+                <div class="blog-detail-cards-content">
+                  <h3 class="blog-detail-cards-title">
+                    Top 10 Features That Make Midlands Airport Parking Stand
+                    Out, Top 10 Features That Make Midlands Airport Parking
+                    Stand Out.
+                  </h3>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="Blog-detail.html" class="blog-detail-cards-item">
+              <div class="blog-detail-cards-card">
+                <img
+                  class="blog-detail-cards-image"
+                  src="/assets/images/related-post-blog.svg"
+                  alt="Blog thumbnail"
+                />
+                <div class="blog-detail-cards-content">
+                  <h3 class="blog-detail-cards-title">
+                    Top 10 Features That Make Midlands Airport Parking Stand
+                    Out, Top 10 Features That Make Midlands Airport Parking
+                    Stand Out.
+                  </h3>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="blog-detail-feature-post">
+        <h2 class="blog-detail-feature-post-title">Featured post</h2>
+
+        <div class="blog-detail-feature-post-cards row">
+          <div class="col-lg-4 col-md-6 col-12 mb-4">
+            <a href="#" class="blog-detail-feature-post-card d-block">
+              <img
+                src="/assets/images/feature-post-card.svg"
+                alt="Featured blog post"
+                class="blog-detail-feature-post-card-image"
+              />
+              <span class="blog-detail-feature-post-card-tag">Latest Blog</span>
+              <div class="blog-detail-feature-post-card-overlay">
+                <h3 class="blog-detail-feature-post-card-title">
+                  Top 10 Features That Make Midlands Airport Parking Stand Out
+                </h3>
+                <p class="blog-detail-feature-post-card-date">16/04/2024</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12 mb-4">
+            <a href="#" class="blog-detail-feature-post-card d-block">
+              <img
+                src="/assets/images/feature-post-card.svg"
+                alt="Featured blog post"
+                class="blog-detail-feature-post-card-image"
+              />
+              <span class="blog-detail-feature-post-card-tag">Latest Blog</span>
+              <div class="blog-detail-feature-post-card-overlay">
+                <h3 class="blog-detail-feature-post-card-title">
+                  Top 10 Features That Make Midlands Airport Parking Stand Out
+                </h3>
+                <p class="blog-detail-feature-post-card-date">16/04/2024</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12 mb-4">
+            <a href="#" class="blog-detail-feature-post-card d-block">
+              <img
+                src="/assets/images/feature-post-card.svg"
+                alt="Featured blog post"
+                class="blog-detail-feature-post-card-image"
+              />
+              <span class="blog-detail-feature-post-card-tag">Latest Blog</span>
+              <div class="blog-detail-feature-post-card-overlay">
+                <h3 class="blog-detail-feature-post-card-title">
+                  Top 10 Features That Make Midlands Airport Parking Stand Out
+                </h3>
+                <p class="blog-detail-feature-post-card-date">16/04/2024</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12 mb-4">
+            <a href="#" class="blog-detail-feature-post-card d-block">
+              <img
+                src="/assets/images/feature-post-card.svg"
+                alt="Featured blog post"
+                class="blog-detail-feature-post-card-image"
+              />
+              <span class="blog-detail-feature-post-card-tag">Latest Blog</span>
+              <div class="blog-detail-feature-post-card-overlay">
+                <h3 class="blog-detail-feature-post-card-title">
+                  Top 10 Features That Make Midlands Airport Parking Stand Out
+                </h3>
+                <p class="blog-detail-feature-post-card-date">16/04/2024</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12 mb-4">
+            <a href="#" class="blog-detail-feature-post-card d-block">
+              <img
+                src="/assets/images/feature-post-card.svg"
+                alt="Featured blog post"
+                class="blog-detail-feature-post-card-image"
+              />
+              <span class="blog-detail-feature-post-card-tag">Latest Blog</span>
+              <div class="blog-detail-feature-post-card-overlay">
+                <h3 class="blog-detail-feature-post-card-title">
+                  Top 10 Features That Make Midlands Airport Parking Stand Out
+                </h3>
+                <p class="blog-detail-feature-post-card-date">16/04/2024</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12 mb-4">
+            <a href="#" class="blog-detail-feature-post-card d-block">
+              <img
+                src="/assets/images/feature-post-card.svg"
+                alt="Featured blog post"
+                class="blog-detail-feature-post-card-image"
+              />
+              <span class="blog-detail-feature-post-card-tag">Latest Blog</span>
+              <div class="blog-detail-feature-post-card-overlay">
+                <h3 class="blog-detail-feature-post-card-title">
+                  Top 10 Features That Make Midlands Airport Parking Stand Out
+                </h3>
+                <p class="blog-detail-feature-post-card-date">16/04/2024</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- footer -->
+      <footer class="footer my-5">
+        <div class="container-fluid">
+          <!-- First Row with Company, Support, Legal -->
+          <div class="row footer-row">
+            <div class="col-6 col-lg-2 footer-col">
+              <h3 class="footer-heading">Company</h3>
+              <div>
+                <a href="About-us.html" class="footer-link">About Us</a>
+                <a href="Career.html" class="footer-link">Career</a>
+                <a href="#" class="footer-link">Press</a>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-2 footer-col">
+              <h3 class="footer-heading">Support</h3>
+              <div>
+                <a href="#" class="footer-link">Help Central</a>
+                <a href="Contact-us.html" class="footer-link">Contact Us</a>
+                <a href="Faq.html" class="footer-link">FAQs</a>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3 footer-col">
+              <h3 class="footer-heading">Legal</h3>
+              <div>
+                <a href="Privacy-policy.html" class="footer-link"
+                  >Privacy Policy</a
+                >
+                <a href="Terms-conditions.html" class="footer-link"
+                  >Terms of services</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-divider"></div>
+
+          <!-- Second Row with Contact Us and Social Media -->
+          <div class="row footer-row">
+            <div class="col-lg-4 col-md-4 col-sm-12 footer-col">
+              <h4 class="footer-contact-title">Contact Us</h4>
+              <div>
+                <p class="footer-contact-text">+92 6565 786786</p>
+                <p class="footer-contact-text">+92 6565 786786</p>
+                <p class="footer-contact-text">
+                  Building no 2 office no 8 abc, xyz
+                </p>
+                <p class="footer-contact-text">abc123@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-4 col-sm-12 footer-col">
+              <h4 class="footer-social-title">Social media</h4>
+              <div class="footer-social-icons">
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-dribbble"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-divider"></div>
+
+          <!-- Third Row with Quick Links -->
+          <div class="row footer-row">
+            <div class="col-12 footer-col">
+              <h4 class="footer-quicklink-title">Quick Link</h4>
+              <div class="footer-quicklinks">
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <!-- Copyright Section -->
+        <div class="footer-copyright">
+          <span>Copyright</span>
+          <div class="footer-copyright-icon">
+            <span>C</span>
+          </div>
+          <span>2024. All rights reserved.</span>
+        </div>
+      </footer>
+    </div>
+    <!-- Bootstrap & jQuery JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

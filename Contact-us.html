@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hivica - Contact-us</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Leaflet CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts - Inter and Poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu-overlay"></div>
+    <!-- add to top -->
+    <button id="feature-back-to-top" class="feature-back-to-top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    <!-- Sticky Navbar (initially hidden) -->
+    <nav class="sticky-navbar" id="stickyNavbar">
+      <div class="container">
+        <div class="sticky-container">
+          <a href="Home.html">
+            <img
+              class="sticky-logo"
+              src="/assets/images/hivica-logo.svg"
+              alt="Hivica Logo"
+            />
+          </a>
+          <button class="sticky-toggler" id="stickyToggler" type="button">
+            <i class="fas fa-bars"></i>
+          </button>
+          <div class="sticky-menu" id="stickyMenu">
+            <ul class="sticky-nav-items">
+              <li class="nav-item-dropdown">
+                <a
+                  href="Services.html"
+                  class="nav-link-text sticky-dropdown-toggle"
+                >
+                  Services <i class="fas fa-chevron-down dropdown-icon"></i>
+                </a>
+                <div class="services-dropdown">
+                  <a href="Services.html" class="dropdown-item">SEO Services</a>
+                  <a href="Services.html" class="dropdown-item"
+                    >PPC Advertising</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Branding & Identity Design</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Graphic & Motion Design</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Website Maintenance & Support</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Lead Generation Services</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >CRM & Sales Automation</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >E-commerce Sales Growth Services</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Affiliate & Performance Marketing</a
+                  >
+                  <a href="Services.html" class="dropdown-item"
+                    >Outbound & Cold Sales Services</a
+                  >
+                </div>
+              </li>
+              <li class="nav-item">
+                <a href="About-us.html" class="nav-link-text">About us</a>
+              </li>
+              <li class="nav-item">
+                <a href="Contact-us.html" class="nav-link-text">Contact us</a>
+              </li>
+            </ul>
+            <div class="sticky-buttons">
+              <a href="#" class="btn-signup sticky-btn">Sign up</a>
+              <a href="#" class="btn-login sticky-btn">Log In</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Main Container with Everything Inside -->
+    <div class="container main-container" id="mainContainer">
+      <!-- Main Navbar inside the container -->
+      <nav class="navbar navbar-custom" id="mainNavbar">
+        <a class="navbar-brand" href="Home.html">
+          <img
+            class="navbar-logo"
+            src="/assets/images/hivica-logo.svg"
+            alt="Hivica Logo"
+          />
+        </a>
+        <button class="navbar-toggler" type="button" id="navbarToggler">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="navbar-menu-container" id="navbarMenu">
+          <ul class="navbar-nav-items">
+            <li class="nav-item-dropdown">
+              <a
+                href="Services.html"
+                class="nav-link-text main-dropdown-toggle"
+                id="servicesDropdown"
+              >
+                Services <i class="fas fa-chevron-down dropdown-icon"></i>
+              </a>
+              <div class="services-dropdown" id="servicesMenu">
+                <a href="Services.html" class="dropdown-item">SEO Services</a>
+                <a href="Services.html" class="dropdown-item"
+                  >PPC Advertising</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Branding & Identity Design</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Graphic & Motion Design</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Website Maintenance & Support</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Lead Generation Services</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >CRM & Sales Automation</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >E-commerce Sales Growth Services</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Affiliate & Performance Marketing</a
+                >
+                <a href="Services.html" class="dropdown-item"
+                  >Outbound & Cold Sales Services</a
+                >
+              </div>
+            </li>
+            <li class="nav-item">
+              <a href="About-us.html" class="nav-link-text">About us</a>
+            </li>
+            <li class="nav-item">
+              <a href="Contact-us.html" class="nav-link-text">Contact us</a>
+            </li>
+          </ul>
+          <div class="navbar-buttons">
+            <a href="#" class="btn-signup">Sign up</a>
+            <a href="#" class="btn-login">Log In</a>
+          </div>
+        </div>
+      </nav>
+      <!-- Hero Section -->
+      <section
+        class="about-hero-section bg-dark text-white position-relative py-5 my-md-5"
+      >
+        <div class="container py-md-4">
+          <div class="row align-items-center justify-content-center">
+            <div class="col-lg-10 text-center position-relative z-index-1">
+              <h1 class="about-hero-heading display-4 mb-3 fw-semibold">
+                Heading for hero section
+              </h1>
+              <p class="about-hero-text lead mb-4">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
+                commodo ligula eget dolor. Aenean massa. Cum sociis natoque
+                penatibus et magnis dis parturient montes, nascetur ridiculus
+                mus. Donec quam felis, ultricies nec, pellentesque eu, pretium
+                quis, sem. Nulla consequat massa quis enim. Donec pede justo,
+                fringilla vel, aliquet nec, vulputate eget, arcu.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Background Elements -->
+        <div
+          class="about-hero-background position-absolute top-0 start-0 w-100 h-100 overflow-hidden"
+        >
+          <div class="about-hero-image position-relative w-100 h-100">
+            <div
+              class="about-ellipse-19 position-absolute rounded-circle"
+            ></div>
+            <div
+              class="about-ellipse-17 position-absolute rounded-circle"
+            ></div>
+            <div
+              class="about-ellipse-18 position-absolute rounded-circle"
+            ></div>
+          </div>
+        </div>
+      </section>
+      <!-- contact us -->
+      <section class="contact-us-main-section">
+        <div class="row g-4">
+          <!-- Address Cards Section -->
+          <div class="col-lg-6">
+            <div class="row g-4 mb-4">
+              <!-- Office Address Card 1 -->
+              <div class="col-md-6 col-lg-12 col-xl-6">
+                <div class="contact-us-main-address-card d-flex">
+                  <div class="contact-us-main-icon-wrapper">
+                    <img
+                      src="/assets/images/location-contact-us.svg"
+                      alt="Location Icon"
+                      class="contact-us-main-icon"
+                    />
+                  </div>
+                  <div>
+                    <h3 class="contact-us-main-title">Office Address</h3>
+                    <p class="contact-us-main-text">
+                      Midlands Airport Parking LTD Regus East Midlands Airport.
+                      Herald Way.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Office Address Card 2 -->
+              <div class="col-md-6 col-lg-12 col-xl-6">
+                <div class="contact-us-main-address-card d-flex">
+                  <div class="contact-us-main-icon-wrapper">
+                    <img
+                      src="/assets/images/location-contact-us.svg"
+                      alt="Location Icon"
+                      class="contact-us-main-icon"
+                    />
+                  </div>
+                  <div>
+                    <h3 class="contact-us-main-title">Office Address</h3>
+                    <p class="contact-us-main-text">
+                      Midlands Airport Parking LTD Regus East Midlands Airport.
+                      Herald Way.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Email Card -->
+            <div class="row">
+              <div class="col-md-6 col-lg-12 col-xl-6">
+                <div class="contact-us-main-address-card d-flex">
+                  <div class="contact-us-main-icon-wrapper">
+                    <img
+                      src="/assets/images/mail-contact-us.svg"
+                      alt="Email Icon"
+                      class="contact-us-main-icon"
+                    />
+                  </div>
+                  <div>
+                    <h3 class="contact-us-main-title">Email Address</h3>
+                    <a
+                      href="mailto:support@emaparking.co.uk"
+                      class="contact-us-main-text contact-us-main-email-text"
+                      >support@emaparking.co.uk</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Section -->
+          <div class="col-lg-6">
+            <div class="contact-us-main-form-container">
+              <form>
+                <div class="contact-us-main-input-field">
+                  <label for="fullName" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control border-0 ps-0"
+                    id="fullName"
+                  />
+                </div>
+
+                <div class="contact-us-main-input-field">
+                  <label for="phone" class="form-label">Phone</label>
+                  <input
+                    type="tel"
+                    class="form-control border-0 ps-0"
+                    id="phone"
+                  />
+                </div>
+
+                <div class="contact-us-main-input-field">
+                  <label for="email" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    class="form-control border-0 ps-0"
+                    id="email"
+                  />
+                </div>
+
+                <div class="contact-us-main-input-field">
+                  <label for="message" class="form-label"
+                    >Message (optional)</label
+                  >
+                  <textarea
+                    class="form-control border-0 ps-0"
+                    id="message"
+                    rows="3"
+                  ></textarea>
+                </div>
+
+                <div class="contact-us-main-char-count">
+                  <span>1000 symbols</span>
+                </div>
+
+                <div>
+                  <button type="submit" class="contact-us-main-submit-btn">
+                    Send Message
+                    <i class="fas fa-chevron-right ms-2"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- map -->
+      <section class="map-section my-5 py-5">
+        <!-- Map Container -->
+        <div class="map-container">
+          <div id="map"></div>
+
+          <!-- Map Overlay Card (hidden by default, shows on hover) -->
+          <div class="map-card">
+            <div class="map-card-header">
+              <div class="map-card-logo">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <h3
+                class="map-card-title"
+                style="font-family: 'Poppins', sans-serif"
+              >
+                Our Location
+              </h3>
+            </div>
+            <div
+              class="map-card-info"
+              style="font-family: 'Poppins', sans-serif"
+            >
+              <p>Midlands Airport Parking LTD</p>
+              <p>Regus East Midlands Airport</p>
+              <p>Herald Way, Derby</p>
+            </div>
+            <div class="map-card-actions">
+              <button
+                class="map-card-btn"
+                style="font-family: 'Poppins', sans-serif"
+              >
+                <i class="fas fa-directions"></i> Directions
+              </button>
+              <button
+                class="map-card-btn outline"
+                style="font-family: 'Poppins', sans-serif"
+              >
+                <i class="fas fa-phone"></i> Contact
+              </button>
+            </div>
+          </div>
+
+          <!-- Map Controls Overlay -->
+          <div class="map-controls">
+            <button
+              class="map-control-btn"
+              id="show-card-btn"
+              style="font-family: 'Poppins', sans-serif"
+            >
+              <i class="fas fa-info-circle"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- footer -->
+      <footer class="footer my-5">
+        <div class="container-fluid">
+          <!-- First Row with Company, Support, Legal -->
+          <div class="row footer-row">
+            <div class="col-6 col-lg-2 footer-col">
+              <h3 class="footer-heading">Company</h3>
+              <div>
+                <a href="About-us.html" class="footer-link">About Us</a>
+                <a href="Career.html" class="footer-link">Career</a>
+                <a href="#" class="footer-link">Press</a>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-2 footer-col">
+              <h3 class="footer-heading">Support</h3>
+              <div>
+                <a href="#" class="footer-link">Help Central</a>
+                <a href="Contact-us.html" class="footer-link">Contact Us</a>
+                <a href="Faq.html" class="footer-link">FAQs</a>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3 footer-col">
+              <h3 class="footer-heading">Legal</h3>
+              <div>
+                <a href="Privacy-policy.html" class="footer-link"
+                  >Privacy Policy</a
+                >
+                <a href="Terms-conditions.html" class="footer-link"
+                  >Terms of services</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-divider"></div>
+
+          <!-- Second Row with Contact Us and Social Media -->
+          <div class="row footer-row">
+            <div class="col-lg-4 col-md-4 col-sm-12 footer-col">
+              <h4 class="footer-contact-title">Contact Us</h4>
+              <div>
+                <p class="footer-contact-text">+92 6565 786786</p>
+                <p class="footer-contact-text">+92 6565 786786</p>
+                <p class="footer-contact-text">
+                  Building no 2 office no 8 abc, xyz
+                </p>
+                <p class="footer-contact-text">abc123@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-4 col-sm-12 footer-col">
+              <h4 class="footer-social-title">Social media</h4>
+              <div class="footer-social-icons">
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-dribbble"></i>
+                </a>
+                <a href="#" class="footer-social-icon">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-divider"></div>
+
+          <!-- Third Row with Quick Links -->
+          <div class="row footer-row">
+            <div class="col-12 footer-col">
+              <h4 class="footer-quicklink-title">Quick Link</h4>
+              <div class="footer-quicklinks">
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+                <a href="#" class="footer-quicklink-item">Lorem ipsum</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <!-- Copyright Section -->
+        <div class="footer-copyright">
+          <span>Copyright</span>
+          <div class="footer-copyright-icon">
+            <span>C</span>
+          </div>
+          <span>2024. All rights reserved.</span>
+        </div>
+      </footer>
+    </div>
+    <!-- Bootstrap & jQuery JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script>
+      // Initialize map with modern style
+      const map = L.map("map", {
+        zoomControl: false,
+        attributionControl: false,
+      }).setView([52.8292, -1.3282], 15); // East Midlands Airport coordinates
+
+      // Add tile layer with modern/Uber-like style
+      L.tileLayer(
+        "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+        {
+          maxZoom: 19,
+          className: "dark-map-style",
+        }
+      ).addTo(map);
+
+      // Custom icon for marker
+      const airportIcon = L.divIcon({
+        className: "custom-marker pulse-marker",
+        iconSize: [20, 20],
+        iconAnchor: [10, 10],
+      });
+
+      // Add marker for East Midlands Airport
+      const marker = L.marker([52.8292, -1.3282], { icon: airportIcon }).addTo(
+        map
+      );
+
+      // Add modern popup to marker
+      marker.bindPopup(`
+      <div>
+        <div class="popup-banner">
+          <p class="popup-banner-title">Midlands Airport Parking</p>
+        </div>
+        <div class="popup-content">
+          <p class="popup-title">Regus East Midlands Airport</p>
+          <p class="popup-address">Herald Way, Derby DE74 2TU</p>
+        </div>
+      </div>
+    `);
+
+      // Add event listeners
+      document
+        .getElementById("show-card-btn")
+        .addEventListener("click", function () {
+          const card = document.querySelector(".map-card");
+          card.classList.toggle("active");
+        });
+
+      // Optional: Add a custom zoom control with modern styling
+      const zoomControl = L.control
+        .zoom({
+          position: "bottomright",
+        })
+        .addTo(map);
+    </script>
+  </body>
+</html>
